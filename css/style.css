@@ -874,3 +874,20 @@ footer {
     }
 
 }
+@media (max-width: 700px) {
+    .navbar {
+        height: auto;
+        padding: 15px 0;
+        flex-direction: column;
+        gap: 15px;
+        background-color: #ffffff9e !important;
+    }
+    
+}
+@media screen and (max-width: 375px) {
+    nav.navbar.bg-white {
+        --bs-bg-opacity: 1;
+        background-color: #ffffff9e !important;
+    }
+    
+}
